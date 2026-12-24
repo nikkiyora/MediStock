@@ -1,6 +1,6 @@
 # MediStock
 Medicine Inventory Management System deployed on AWS.
-The demo link of the server is http://35.154.134.156(Available only when server is running)
+The demo link of the server is http://35.154.134.156 (Available only when server is running)
 ## Tech Stack
 - Frontend: HTML, CSS, JavaScript
 - Backend: Python, Flask, Gunicorn
