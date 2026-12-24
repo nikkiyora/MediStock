@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediStock — Smart Medical Inventory Management System</title>
+    <meta name="description" content="Simplify and automate hospital and pharmacy medicine inventory, stock levels, batch numbers, expiry dates, and low-stock alerts.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+    <!-- ======================== Navigation Bar ======================== -->
+    <header class="site-header">
+        <div class="container">
+            <nav class="navbar" id="mainNavbar" aria-label="Primary navigation">
+                <a href="index.html" class="brand">
+                    <span class="brand-icon" aria-hidden="true">+</span>
+                    <span>Medi<span class="brand-sub">Stock</span></span>
+                </a>
+
+                <ul class="nav-links">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#workflow">How It Works</a></li>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <a href="login.html" class="btn btn-secondary btn-sm">Sign In</a>
+                    <a href="login.html?tab=register" class="btn btn-primary btn-sm">Get Started</a>
+                </div>
+
+                <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ======================== Hero Section ======================== -->
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div>
+                        <span class="hero-pill">
+                            <span class="hero-pill-dot" aria-hidden="true"></span>
+                            Smart Healthcare Inventory Platform
+                        </span>
+                        <h1>Manage Medicines, Stock &amp; Expiry Dates with Confidence.</h1>
+                        <p class="hero-subtitle">
+                            MediStock helps hospitals, clinics, and pharmacies track batches, prevent stockouts,
+                            catch expiring medicines early, and keep complete inventory records in one clean dashboard.
+                        </p>
+
+                        <div class="hero-actions">
+                            <a href="login.html?tab=register" class="btn btn-primary btn-lg">Create Free Account</a>
+                            <a href="login.html" class="btn btn-secondary btn-lg">Sign In to Dashboard</a>
+                        </div>
+
+                        <div class="hero-metrics">
+                            <div class="hero-metric">
+                                <strong>Real-Time</strong>
+                                <span>Stock &amp; Batch Monitoring</span>
+                            </div>
+                            <div class="hero-metric">
+                                <strong>Automated</strong>
+                                <span>Low-Stock &amp; Expiry Alerts</span>
+                            </div>
+                            <div class="hero-metric">
+                                <strong>Role-Based</strong>
+                                <span>Admin &amp; Staff Access</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Clean Visual Preview Card -->
+                    <aside class="hero-preview" aria-label="Sample MediStock dashboard preview">
+                        <div class="preview-header">
+                            <span class="preview-title">Inventory Snapshot</span>
+                            <span class="badge badge-info">Live Preview</span>
+                        </div>
+
+                        <div class="preview-stats">
+                            <div class="preview-stat teal">
+                                <div class="label">Total Medicines</div>
+                                <div class="value">248</div>
+                            </div>
+                            <div class="preview-stat">
+                                <div class="label">Units Available</div>
+                                <div class="value">14,820</div>
+                            </div>
+                            <div class="preview-stat warning">
+                                <div class="label">Low Stock</div>
+                                <div class="value">12</div>
+                            </div>
+                            <div class="preview-stat danger">
+                                <div class="label">Expired Batches</div>
+                                <div class="value">3</div>
+                            </div>
+                        </div>
+
+                        <div class="preview-alert-list">
+                            <div class="preview-alert">
+                                <div>
+                                    <strong>Amoxicillin 500mg</strong>
+                                    <small>Batch #AMX-204 &bull; 18 units left (min: 50)</small>
+                                </div>
+                                <span class="badge badge-warning">Low Stock</span>
+                            </div>
+                            <div class="preview-alert">
+                                <div>
+                                    <strong>Insulin Glargine</strong>
+                                    <small>Batch #INS-089 &bull; Expires in 14 days</small>
+                                </div>
+                                <span class="badge badge-danger">Expiring</span>
+                            </div>
+                            <div class="preview-alert">
+                                <div>
+                                    <strong>Paracetamol 650mg</strong>
+                                    <small>Batch #PCM-712 &bull; 640 units in stock</small>
+                                </div>
+                                <span class="badge badge-success">Healthy</span>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== Features Section ======================== -->
+        <section class="section section-white" id="features">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-eyebrow">Core Capabilities</span>
+                    <h2>Everything your medical facility needs in one place</h2>
+                    <p>Designed to replace error-prone spreadsheets with reliable, structured workflows for pharmacy and hospital teams.</p>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                            </svg>
+                        </div>
+                        <h3>Interactive Dashboard</h3>
+                        <p>Monitor total medicines, available stock, low-stock counts, expired items, and recently added records at a glance.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M10.5 20.5 3.5 13.5a4.95 4.95 0 1 1 7-7l7 7a4.95 4.95 0 1 1-7 7Z"></path>
+                                <path d="m8.5 8.5 7 7"></path>
+                            </svg>
+                        </div>
+                        <h3>Medicine CRUD Records</h3>
+                        <p>Add, view, search, edit, and remove medicines complete with category, manufacturer, batch number, pricing, and supplier details.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"></path>
+                                <path d="M3 5v14a2 2 0 0 0 2 2h16v-5"></path>
+                                <path d="M18 12a2 2 0 0 0 0 4h4v-4Z"></path>
+                            </svg>
+                        </div>
+                        <h3>Stock Movement Tracking</h3>
+                        <p>Log every stock-in replenishment and stock-out dispatch with quantities, dates, and the responsible user ID.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                        </div>
+                        <h3>Expiry Date Monitoring</h3>
+                        <p>Automatically classify medicines into expired, expiring soon (within 30 days), and safe stock so nothing goes unnoticed.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path>
+                                <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path>
+                            </svg>
+                        </div>
+                        <h3>Smart Alerts &amp; Notifications</h3>
+                        <p>Receive automatic low-stock and expiry warning notifications stored in MongoDB and track unread vs. resolved status.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path>
+                            </svg>
+                        </div>
+                        <h3>Secure Role-Based Access</h3>
+                        <p>Password hashing and token authentication protect inventory data while separating Administrator and Staff permissions.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== How It Works ======================== -->
+        <section class="section" id="workflow">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-eyebrow">Simple Workflow</span>
+                    <h2>Up and running in three easy steps</h2>
+                    <p>Built for clarity so pharmacy staff can spend less time logging data and more time supporting patients.</p>
+                </div>
+
+                <div class="steps-grid">
+                    <article class="step-card">
+                        <span class="step-number">1</span>
+                        <h3>Sign In Securely</h3>
+                        <p>Register or log in as an Administrator or Staff member to unlock your role-protected MediStock workspace.</p>
+                    </article>
+                    <article class="step-card">
+                        <span class="step-number">2</span>
+                        <h3>Add &amp; Organize Medicines</h3>
+                        <p>Record medicine names, manufacturers, batch numbers, manufacturing and expiry dates, minimum stock levels, and suppliers.</p>
+                    </article>
+                    <article class="step-card">
+                        <span class="step-number">3</span>
+                        <h3>Monitor Alerts &amp; Stock</h3>
+                        <p>Update quantities during dispensing or restocking and let MediStock surface low-stock and expiry alerts automatically.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== CTA Section ======================== -->
+        <section class="section">
+            <div class="container">
+                <div class="cta-banner">
+                    <h2>Ready to modernize your medical inventory?</h2>
+                    <p>Start tracking medicine stock, batches, and expiry dates accurately with MediStock.</p>
+                    <div class="hero-actions" style="justify-content: center; margin-bottom: 0;">
+                        <a href="login.html?tab=register" class="btn btn-white btn-lg">Create Account</a>
+                        <a href="login.html" class="btn btn-outline-white btn-lg">Sign In</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ======================== Footer ======================== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="index.html" class="brand">
+                <span class="brand-icon" aria-hidden="true">+</span>
+                <span>Medi<span class="brand-sub">Stock</span></span>
+            </a>
+
+            <div class="footer-links">
+                <a href="#features">Features</a>
+                <a href="#workflow">How It Works</a>
+                <a href="login.html">Sign In</a>
+                <a href="dashboard.html">Dashboard</a>
+            </div>
+
+            <p>&copy; <span id="footerYear"></span> MediStock. Built with HTML, CSS, JavaScript, Flask &amp; MongoDB.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Set footer year dynamically
+        document.getElementById('footerYear').textContent = new Date().getFullYear();
+
+        // Mobile navigation toggle
+        const navToggle = document.getElementById('navToggle');
+        const mainNavbar = document.getElementById('mainNavbar');
+
+        navToggle.addEventListener('click', () => {
+            const isOpen = mainNavbar.classList.toggle('mobile-open');
+            navToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+    </script>
+</body>
+</html>

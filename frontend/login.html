@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sign In — MediStock</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+
+<body>
+
+    <main class="auth-page">
+
+        <!-- Left Brand Banner -->
+
+        <section class="auth-banner" aria-label="About MediStock">
+
+            <a href="index.html" class="brand">
+
+                <span class="brand-icon" aria-hidden="true">+</span>
+
+                <span>
+                    Medi<span class="brand-sub">Stock</span>
+                </span>
+
+            </a>
+
+            <div class="auth-banner-content">
+
+                <h1>
+                    Smart medical inventory built for accuracy.
+                </h1>
+
+                <p>
+                    Keep every medicine batch, stock movement,
+                    supplier detail, and expiry alert organized
+                    in one secure workspace for your hospital
+                    or pharmacy team.
+                </p>
+
+                <ul class="auth-checklist">
+
+                    <li>Real-time stock quantity tracking</li>
+
+                    <li>Automatic low-stock &amp; expiry warnings</li>
+
+                    <li>Complete stock transaction audit trail</li>
+
+                    <li>Role-based Admin &amp; Staff permissions</li>
+
+                </ul>
+
+            </div>
+
+            <p style="font-size: 0.85rem; color: rgba(255,255,255,0.65);">
+
+                Cloud-ready stack: HTML, CSS, JavaScript,
+                Python Flask, AWS DynamoDB and SNS.
+
+            </p>
+
+        </section>
+
+
+        <!-- Authentication Panel -->
+
+        <section class="auth-panel">
+
+            <div class="auth-card">
+
+                <div style="margin-bottom: 22px;">
+
+                    <a
+                        href="index.html"
+                        class="btn btn-ghost btn-sm"
+                        style="margin-left: -10px; margin-bottom: 12px;"
+                    >
+                        &larr; Back to Home
+                    </a>
+
+                    <h2
+                        id="authHeading"
+                        style="font-size: 1.55rem; color: var(--navy); letter-spacing: -0.02em;"
+                    >
+                        Welcome back
+                    </h2>
+
+                    <p
+                        id="authSubheading"
+                        class="text-muted"
+                        style="font-size: 0.92rem; margin-top: 4px;"
+                    >
+                        Sign in with your email and password
+                        to access MediStock.
+                    </p>
+
+                </div>
+
+
+                <!-- Tab Switcher -->
+
+                <div
+                    class="auth-tabs"
+                    role="tablist"
+                    aria-label="Authentication mode"
+                >
+
+                    <button
+                        type="button"
+                        id="tabLogin"
+                        class="auth-tab active"
+                        role="tab"
+                        aria-selected="true"
+                    >
+                        Sign In
+                    </button>
+
+                    <button
+                        type="button"
+                        id="tabRegister"
+                        class="auth-tab"
+                        role="tab"
+                        aria-selected="false"
+                    >
+                        Register
+                    </button>
+
+                </div>
+
+
+                <!-- Status Alert -->
+
+                <div
+                    id="authAlert"
+                    class="alert alert-danger hidden"
+                    role="alert"
+                ></div>
+
+
+                <!-- Login Form -->
+
+                <form id="loginForm" novalidate>
+
+                    <div class="form-group">
+
+                        <label
+                            class="form-label"
+                            for="loginEmail"
+                        >
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="loginEmail"
+                            class="form-control"
+                            placeholder="name@hospital.com"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label
+                            class="form-label"
+                            for="loginPassword"
+                        >
+                            Password
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="loginPassword"
+                                class="form-control"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                data-target="loginPassword"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        id="loginSubmitBtn"
+                        class="btn btn-primary btn-block btn-lg"
+                        style="margin-top: 8px;"
+                    >
+                        Sign In
+                    </button>
+
+                </form>
+
+
+                <!-- Registration Form -->
+
+                <form
+                    id="registerForm"
+                    class="hidden"
+                    novalidate
+                >
+
+                    <div class="form-group">
+
+                        <label
+                            class="form-label"
+                            for="regName"
+                        >
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="regName"
+                            class="form-control"
+                            placeholder="Dr. Ananya Sharma"
+                            autocomplete="name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label
+                            class="form-label"
+                            for="regEmail"
+                        >
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="regEmail"
+                            class="form-control"
+                            placeholder="name@hospital.com"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label
+                            class="form-label"
+                            for="regPassword"
+                        >
+                            Password
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="regPassword"
+                                class="form-control"
+                                placeholder="At least 6 characters"
+                                autocomplete="new-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                data-target="regPassword"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label
+                            class="form-label"
+                            for="regConfirmPassword"
+                        >
+                            Confirm Password
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="regConfirmPassword"
+                                class="form-control"
+                                placeholder="Re-enter your password"
+                                autocomplete="new-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                data-target="regConfirmPassword"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <p
+                        class="form-help"
+                        style="margin-bottom: 14px;"
+                    >
+                        New registrations automatically receive
+                        Staff access.
+                    </p>
+
+
+                    <button
+                        type="submit"
+                        id="registerSubmitBtn"
+                        class="btn btn-primary btn-block btn-lg"
+                        style="margin-top: 8px;"
+                    >
+                        Create Account
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript -->
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+
+</body>
+</html>

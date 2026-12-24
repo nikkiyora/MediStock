@@ -1,0 +1,15 @@
+.env
+.env.*
+venv/
+backend/venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pem
+node_modules/
+dist/
+build/
+
+backend/check.txt
+backend/code.txt
+medistock-deploy.zip
